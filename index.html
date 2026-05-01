@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CuongOutLook - COL Script Hub</title>
+  <style>
+    :root {
+      --bg: #030914;
+      --panel: #0a1424;
+      --panel-2: #0f2033;
+      --line: #1d3d57;
+      --acc: #00d4ff;
+      --text: #e6f4ff;
+      --muted: #97aec2;
+      --good: #2de28e;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 20% 10%, #0b2742 0%, transparent 40%),
+        radial-gradient(circle at 80% 80%, #07243f 0%, transparent 34%),
+        var(--bg);
+      min-height: 100vh;
+      line-height: 1.5;
+    }
+    .container {
+      width: min(1080px, 92%);
+      margin: 32px auto 40px;
+    }
+    .hero {
+      padding: 26px 24px;
+      background: linear-gradient(140deg, rgba(0, 212, 255, 0.14), rgba(0, 212, 255, 0.02));
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.35);
+    }
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.55rem, 2.7vw, 2.3rem);
+      letter-spacing: 0.3px;
+    }
+    .hero p {
+      margin: 0;
+      color: var(--muted);
+      max-width: 860px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 14px;
+      margin-top: 16px;
+    }
+    .card {
+      background: linear-gradient(160deg, rgba(15, 32, 51, 0.92), rgba(6, 15, 27, 0.95));
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 14px 14px 12px;
+    }
+    .card h3 {
+      margin: 0 0 10px;
+      font-size: 1rem;
+      color: var(--acc);
+    }
+    .chip {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid #1f556f;
+      background: rgba(0, 212, 255, 0.08);
+      color: #a9e8ff;
+      margin: 0 6px 8px 0;
+      font-size: 0.82rem;
+    }
+    ul {
+      margin: 0;
+      padding-left: 18px;
+      color: var(--muted);
+    }
+    li { margin: 5px 0; }
+    .code-wrap {
+      margin-top: 18px;
+      border: 1px solid #245070;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #040b16;
+    }
+    .code-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 14px;
+      border-bottom: 1px solid #18364f;
+      background: #081426;
+      font-size: 0.86rem;
+      color: #9adfff;
+    }
+    pre {
+      margin: 0;
+      padding: 14px;
+      overflow-x: auto;
+      color: #d0ecff;
+      font-size: 0.9rem;
+    }
+    .warn {
+      margin-top: 16px;
+      padding: 10px 12px;
+      border-left: 3px solid var(--good);
+      background: rgba(45, 226, 142, 0.08);
+      color: #b7ffd8;
+      border-radius: 8px;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <section class="hero">
+      <h1>CuongOutLook Aimbot OP v3.0 - COL Overview</h1>
+      <p>
+        A complete information page extracted from <code>COL.lua</code>: runtime structure, theme system, language support, tab menu, and activation script.
+      </p>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <h3>System Information (from COL.lua)</h3>
+        <ul>
+          <li>Runtime key: <code>__CuongOutLookRuntime</code></li>
+          <li>Cleanup mechanism: disconnects connections, removes drawings, unbinds render steps</li>
+          <li>Roblox services used: Players, RunService, TweenService, TeleportService, HttpService</li>
+          <li>Theme synchronized with a dark/cyan palette and auto-refresh from file/source</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <h3>Feature Tabs</h3>
+        <span class="chip">Protect</span>
+        <span class="chip">ESP</span>
+        <span class="chip">Aimbot</span>
+        <span class="chip">Macro</span>
+        <span class="chip">Reality</span>
+        <span class="chip">Movement</span>
+        <span class="chip">Items</span>
+        <span class="chip">Visual</span>
+        <span class="chip">World</span>
+        <span class="chip">Players</span>
+        <span class="chip">Auto Chat</span>
+        <span class="chip">Sound</span>
+        <span class="chip">Setting</span>
+        <span class="chip">Credit Admin</span>
+      </article>
+
+      <article class="card">
+        <h3>Script Link Sources</h3>
+        <ul>
+          <li>Header source: GitHub raw (Header.txt, Cre Header.txt)</li>
+          <li>Theme source: GitHub raw (ThemeColor/ThemeColor.txt)</li>
+          <li>Default background/avatar source: postimg.cc</li>
+          <li>Multi-language support: Vietnamese / English / Japanese</li>
+        </ul>
+      </article>
+    </section>
+
+    <section class="code-wrap">
+      <div class="code-head">
+        <strong>Activation Script</strong>
+        <span>Copy and run in your executor</span>
+      </div>
+      <pre><code>loadstring(game:HttpGet("https://cuongoutlook.chauchicuong-172005.workers.dev/download"))()</code></pre>
+    </section>
+
+    <p class="warn">
+      Note: only run scripts in trusted environments. Verify the source and permissions before execution.
+    </p>
+  </main>
+</body>
+</html>
